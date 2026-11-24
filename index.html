@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>СтройТех — Фасадные термопанели из натурального клинкера</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f4f6f5;
+    color: #222;
+    padding-bottom: 30px;
+  }
+
+  /* ==== ШАПКА ==== */
+  header {
+    background: #1e7a3c;
+    color: #fff;
+    padding: 20px 16px 22px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+  }
+  header h1 {
+    font-size: 30px;
+    letter-spacing: 4px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  header .phone-big {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 8px 22px;
+    border: 2px solid rgba(255,255,255,.55);
+    border-radius: 40px;
+    transition: background .15s, border-color .15s;
+  }
+  header .phone-big:hover {
+    background: rgba(255,255,255,.15);
+    border-color: #fff;
+  }
+
+  /* ==== ПЛАШКА ПОД ШАПКОЙ (переход на портал) ==== */
+  .portal-hero {
+    max-width: 1400px;
+    margin: 18px auto 0;
+    padding: 0 24px;
+  }
+  .portal-hero a {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: linear-gradient(135deg, #0f5c8a 0%, #1e7a3c 100%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 16px;
+    padding: 20px 24px;
+    box-shadow: 0 8px 24px rgba(15,92,138,.28);
+    transition: transform .18s, box-shadow .18s;
+    position: relative;
+    overflow: hidden;
+  }
+  .portal-hero a::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 40%;
+    height: 200%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,.18), transparent);
+    transform: skewX(-20deg);
+    transition: left .6s;
+  }
+  .portal-hero a:hover::before { left: 120%; }
+  .portal-hero a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 34px rgba(15,92,138,.4);
+  }
+  .portal-hero .ph-badge {
+    display: inline-block;
+    background: rgba(255,255,255,.18);
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 30px;
+    padding: 3px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .portal-hero .ph-icon {
+    font-size: 42px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .portal-hero .ph-text { flex: 1; }
+  .portal-hero .ph-title {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: .3px;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+  .portal-hero .ph-sub {
+    font-size: 13px;
+    opacity: .92;
+    line-height: 1.45;
+  }
+  .portal-hero .ph-arrow {
+    font-size: 28px;
+    flex-shrink: 0;
+    transition: transform .18s;
+  }
+  .portal-hero a:hover .ph-arrow {
+    transform: translateX(5px);
+  }
+
+  /* ==== ВСТУПИТЕЛЬНЫЙ БЛОК ==== */
+  .intro {
+    max-width: 1400px;
+    margin: 22px auto 4px;
+    padding: 0 24px;
+  }
+  .intro-inner {
+    background: linear-gradient(145deg, #ffffff 0%, #eef6fb 100%);
+    border-radius: 20px;
+    padding: 26px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(15,92,138,.12);
+    border: 1px solid rgba(30,122,60,.18);
+  }
+  .intro-photo {
+    flex: 1 1 380px;
+    min-width: 260px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #d9e9f2;
+    box-shadow: 0 14px 28px -10px rgba(0,0,0,.25);
+  }
+  .intro-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    object-position: center;
+  }
+  .intro-text { flex: 1 1 380px; }
+  .intro-text .intro-badge {
+    display: inline-block;
+    background: rgba(30,122,60,.1);
+    color: #1e7a3c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .6px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 30px;
+    border-left: 4px solid #1e7a3c;
+    margin-bottom: 12px;
+  }
+  .intro-text h2 {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #1e7a3c, #0f5c8a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 12px;
+  }
+  .intro-text p {
+    font-size: 15px;
+    color: #35505f;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+  .intro-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0f5c8a;
+  }
+  .intro-points span { display: inline-flex; align-items: center; gap: 7px; }
+  .intro-points span::before {
+    content: "✓";
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: #1e7a3c;
+    color: #fff;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ==== СЕТКА ==== */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 18px;
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  /* ==== КАРТОЧКА ТОВАРА ==== */
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 5px rgba(0,0,0,.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform .15s, box-shadow .15s;
+    position: relative;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,.15);
+  }
+  .card-img-wrap {
+    position: relative;
+    cursor: zoom-in;
+    border-bottom: 1px solid #eee;
+    overflow: hidden;
+    background: #fafafa;
+  }
+  .card-img-wrap img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    padding: 0;
+    transition: transform .3s ease;
+  }
+  .card:hover .card-img-wrap img { transform: scale(1.04); }
+
+  .badge-hit {
+    position: absolute;
+    top: 10px; left: 10px;
+    background: linear-gradient(135deg, #e6b12e, #d18f1c);
+    color: #1a2e3b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .4px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+    z-index: 2;
+  }
+  .badge-frost {
+    position: absolute;
+    bottom: 10px; right: 10px;
+    background: rgba(15,92,138,.92);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 30px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid rgba(255,255,255,.4);
+  }
+  .badge-frost::before { content: "❄"; font-size: 10px; }
+
+  .card-body {
+    padding: 12px 14px 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .card-title {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 6px;
+    color: #1a1a1a;
+  }
+  .card-title .art {
+    font-size: 17px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #1e7a3c, #0f5c8a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: block;
+    margin-bottom: 2px;
+  }
+  .price {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1e7a3c;
+    margin-bottom: 6px;
+  }
+  .price small { font-size: 12px; font-weight: 500; color: #777; }
+  .mini-specs {
+    font-size: 11px;
+    color: #3c5a6b;
+    line-height: 1.7;
+    border-top: 1px dashed #e0e0e0;
+    padding-top: 8px;
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .mini-specs span { display: inline-flex; align-items: center; gap: 4px; }
+  .btn-order {
+    display: inline-block;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #1e7a3c, #0f5c8a);
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .3px;
+    padding: 9px 12px;
+    border-radius: 30px;
+    text-align: center;
+    transition: filter .15s, box-shadow .15s;
+    box-shadow: 0 4px 12px -4px rgba(30,122,60,.6);
+  }
+  .btn-order:hover { filter: brightness(1.08); box-shadow: 0 6px 16px -4px rgba(15,92,138,.7); }
+
+  /* ==== CTA С ТЕЛЕФОНОМ ==== */
+  .cta-row {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #1e7a3c, #2a9b4f);
+    color: #fff;
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(30,122,60,.2);
+    margin: 4px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+  .cta-row .cta-text {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  .cta-row .cta-text small {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+    opacity: .85;
+    margin-top: 2px;
+  }
+  .cta-row .cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #1e7a3c;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .3px;
+    padding: 8px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .cta-row .cta-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,.18);
+  }
+
+  /* ==== БЛОК «СТРОИТЕЛЬНЫЙ ПОРТАЛ РОСТОВА» В СЕТКЕ ==== */
+  .portal-block {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #0f5c8a 0%, #1e7a3c 100%);
+    color: #fff;
+    border-radius: 14px;
+    padding: 22px 24px;
+    box-shadow: 0 8px 24px rgba(15,92,138,.28);
+    margin: 6px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .portal-block::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 40%;
+    height: 200%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,.15), transparent);
+    transform: skewX(-20deg);
+    transition: left .7s;
+  }
+  .portal-block:hover::before { left: 120%; }
+
+  .portal-block .pb-badge {
+    display: inline-block;
+    background: rgba(255,255,255,.18);
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 30px;
+    padding: 3px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .portal-block .pb-title {
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 8px;
+    letter-spacing: .2px;
+  }
+  .portal-block .pb-sub {
+    font-size: 13px;
+    opacity: .93;
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+  .portal-block .pb-sub b {
+    color: #fff;
+    font-weight: 700;
+    background: rgba(255,255,255,.15);
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+  .portal-block .pb-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+    font-size: 12px;
+  }
+  .portal-block .pb-stats span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    opacity: .95;
+  }
+  .portal-block .pb-stats b {
+    font-size: 15px;
+    font-weight: 800;
+    color: #fff;
+  }
+  .portal-block .pb-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    color: #0f5c8a;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: .3px;
+    padding: 11px 22px;
+    border-radius: 30px;
+    transition: transform .15s, box-shadow .15s;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  }
+  .portal-block .pb-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+  }
+  .portal-block .pb-btn .pb-arrow {
+    transition: transform .15s;
+  }
+  .portal-block .pb-btn:hover .pb-arrow {
+    transform: translateX(4px);
+  }
+
+  /* ==== ПОДВАЛ ==== */
+  footer {
+    text-align: center;
+    padding: 24px 16px 10px;
+    color: #6b7770;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  footer a {
+    color: #1e7a3c;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  footer a:hover { text-decoration: underline; }
+  footer .portal-link {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #8a9490;
+  }
+  footer .portal-link a {
+    color: #0f5c8a;
+    font-weight: 600;
+  }
+
+  /* ==== ЛАЙТБОКС ==== */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(10,25,35,.92);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .2s ease, visibility .2s ease;
+  }
+  .lightbox.active { opacity: 1; visibility: visible; }
+  .lightbox-inner {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    max-width: 560px;
+    width: 100%;
+    box-shadow: 0 30px 60px -20px #000;
+    transform: scale(.96);
+    transition: transform .2s ease;
+    position: relative;
+  }
+  .lightbox.active .lightbox-inner { transform: scale(1); }
+  .lightbox-inner img {
+    width: 100%;
+    aspect-ratio: 1 / .85;
+    object-fit: cover;
+    display: block;
+    background: #e4edf3;
+  }
+  .lightbox-body { padding: 20px 22px 24px; }
+  .lightbox-body .lb-art {
+    font-size: 24px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #1e7a3c, #0f5c8a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 2px;
+  }
+  .lightbox-body .lb-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a2e3b;
+    margin-bottom: 12px;
+  }
+  .lightbox-body .lb-price {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1e7a3c;
+    margin-bottom: 14px;
+  }
+  .lightbox-body .lb-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .lightbox-body .lb-actions .btn-order { flex: 1; margin-top: 0; padding: 12px 16px; font-size: 13px; }
+  .lightbox-close {
+    position: absolute;
+    top: 12px; right: 14px;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(0,0,0,.45);
+    backdrop-filter: blur(6px);
+    color: #fff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+    transition: background .15s, transform .15s;
+  }
+  .lightbox-close:hover { background: #1e7a3c; transform: rotate(90deg); }
+
+  /* ==== МОБИЛЬНАЯ АДАПТАЦИЯ ==== */
+  @media (max-width: 700px) {
+    header h1 { font-size: 24px; letter-spacing: 3px; }
+    header .phone-big { font-size: 20px; padding: 7px 18px; }
+
+    .portal-hero { padding: 0 14px; margin-top: 14px; }
+    .portal-hero a { padding: 16px 14px; gap: 12px; border-radius: 12px; }
+    .portal-hero .ph-icon { font-size: 32px; }
+    .portal-hero .ph-title { font-size: 15px; }
+    .portal-hero .ph-sub { font-size: 12px; }
+    .portal-hero .ph-arrow { font-size: 22px; }
+    .portal-hero .ph-badge { font-size: 10px; padding: 2px 10px; }
+
+    .intro { padding: 0 14px; margin-top: 16px; }
+    .intro-inner { padding: 18px 16px; gap: 18px; border-radius: 16px; }
+    .intro-photo { flex: 1 1 100%; }
+    .intro-photo img { max-height: 240px; }
+    .intro-text h2 { font-size: 20px; }
+    .intro-text p { font-size: 13px; }
+    .intro-points { font-size: 12px; gap: 8px 14px; }
+
+    .grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 14px 10px;
+    }
+    .card-img-wrap img { height: 130px; }
+    .card-body { padding: 10px 10px 12px; }
+    .card-title { font-size: 11px; }
+    .card-title .art { font-size: 14px; }
+    .price { font-size: 16px; }
+    .mini-specs { font-size: 10px; line-height: 1.5; gap: 2px 8px; }
+    .btn-order { font-size: 11px; padding: 8px 8px; }
+    .badge-hit { font-size: 8px; padding: 3px 8px; top: 7px; left: 7px; }
+    .badge-frost { font-size: 8px; padding: 2px 7px; bottom: 7px; right: 7px; }
+
+    .cta-row { padding: 12px 12px; gap: 8px; }
+    .cta-row .cta-text { font-size: 12px; }
+    .cta-row .cta-text small { font-size: 10px; }
+    .cta-row .cta-btn { font-size: 12px; padding: 7px 14px; }
+
+    .portal-block { padding: 16px 16px; border-radius: 12px; }
+    .portal-block .pb-badge { font-size: 10px; padding: 2px 10px; margin-bottom: 8px; }
+    .portal-block .pb-title { font-size: 15px; margin-bottom: 6px; }
+    .portal-block .pb-sub { font-size: 12px; margin-bottom: 12px; line-height: 1.45; }
+    .portal-block .pb-stats { gap: 10px; font-size: 11px; margin-bottom: 14px; }
+    .portal-block .pb-stats b { font-size: 13px; }
+    .portal-block .pb-btn { font-size: 13px; padding: 10px 18px; }
+
+    .lightbox-inner img { aspect-ratio: 1 / 1; }
+    .lightbox-body { padding: 16px; }
+    .lightbox-body .lb-art { font-size: 20px; }
+    .lightbox-body .lb-price { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==== ШАПКА ==== -->
+<header>
+  <h1>СтройТех</h1>
+  <a class="phone-big" href="tel:+79281647988">+7 (928) 164-79-88</a>
+</header>
+
+<!-- ==== ПЛАШКА ПОД ШАПКОЙ ==== -->
+<div class="portal-hero">
+  <a href="https://lex39039.github.io/rfrostov-portal/?clckid=36f7699f" target="_blank" rel="noopener">
+    <span class="ph-icon">🏗️</span>
+    <span class="ph-text">
+      <span class="ph-badge">Строительный портал Ростова-на-Дону</span>
+      <span class="ph-title">Проверенные строительные компании Ростова-на-Дону</span>
+      <span class="ph-sub">Каталог компаний, рейтинги, отзывы и контакты — на одном портале</span>
+    </span>
+    <span class="ph-arrow">→</span>
+  </a>
+</div>
+
+<!-- ==== ВСТУПИТЕЛЬНЫЙ БЛОК ==== -->
+<div class="intro">
+  <div class="intro-inner">
+    <div class="intro-photo">
+      <img src="main-klinker.jpg" alt="Дом с фасадными термопанелями из натурального клинкера">
+    </div>
+    <div class="intro-text">
+      <span class="intro-badge">Натуральный клинкер · Фасад под ключ</span>
+      <h2>Фасадные термопанели из натурального клинкера</h2>
+      <p>
+        Продаём материал и выполняем профессиональный монтаж под ключ: расчёт,
+        доставка и гарантия. Натуральный клинкер сохраняет фактуру и цвет
+        десятилетиями, а утеплитель в составе панели делает дом тёплым и тихим.
+      </p>
+      <div class="intro-points">
+        <span>Продажа материала</span>
+        <span>Монтаж под ключ</span>
+        <span>Расчёт и доставка</span>
+        <span>Гарантия</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid">
+
+  <!-- ============ 19 КАРТОЧЕК ТЕРМОПАНЕЛЕЙ ============ -->
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 10-21" data-img="i (1).webp">
+      <span class="badge-hit">Хит продаж</span>
+      <span class="badge-frost">F300</span>
+      <img src="i (1).webp" alt="Термопанель клинкер натуральный Арт. 10-21">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 10-21</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 12-20" data-img="i (2).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (2).webp" alt="Термопанель клинкер натуральный Арт. 12-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 12-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 13-20" data-img="i (3).webp">
+      <span class="badge-hit">Утепление + Фасад</span>
+      <img src="i (3).webp" alt="Термопанель клинкер натуральный Арт. 13-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 13-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 14-20" data-img="i (4).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (4).webp" alt="Термопанель клинкер натуральный Арт. 14-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 14-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 15-20" data-img="i (5).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (5).webp" alt="Термопанель клинкер натуральный Арт. 15-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 15-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 16-20" data-img="i (6).webp">
+      <span class="badge-hit">Хит продаж</span>
+      <img src="i (6).webp" alt="Термопанель клинкер натуральный Арт. 16-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 16-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <!-- ▼ CTA №1 ▼ -->
+  <div class="cta-row">
+    <div class="cta-text">
+      Нужна помощь с выбором?
+      <small>Подскажем по фактуре, цвету и объёму</small>
+    </div>
+    <a class="cta-btn" href="tel:+79281647988">Получить консультацию</a>
+  </div>
+  <!-- ▲ CTA №1 ▲ -->
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 17-20" data-img="i (7).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (7).webp" alt="Термопанель клинкер натуральный Арт. 17-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 17-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 18-20" data-img="i (8).webp">
+      <span class="badge-hit">Утепление + Фасад</span>
+      <img src="i (8).webp" alt="Термопанель клинкер натуральный Арт. 18-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 18-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 19-20" data-img="i (9).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (9).webp" alt="Термопанель клинкер натуральный Арт. 19-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 19-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 20-20" data-img="i (10).webp">
+      <span class="badge-hit">Хит продаж</span>
+      <img src="i (10).webp" alt="Термопанель клинкер натуральный Арт. 20-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 20-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 21-20" data-img="i (11).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (11).webp" alt="Термопанель клинкер натуральный Арт. 21-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 21-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <!-- ▼ БЛОК «СТРОИТЕЛЬНЫЙ ПОРТАЛ РОСТОВА» №1 ▼ -->
+  <div class="portal-block">
+    <span class="pb-badge">Строительный портал Ростова-на-Дону</span>
+    <div class="pb-title">Проверенные строительные компании Ростова-на-Дону</div>
+    <div class="pb-sub">
+      На портале собраны компании, которые работают в Ростове и области:
+      <b>рейтинги</b>, <b>отзывы</b>, <b>контакты</b> — всё в одном месте.
+    </div>
+    <div class="pb-stats">
+      <span>🏢 <b>200+</b> компаний</span>
+      <span>⭐ <b>4.7</b> средний рейтинг</span>
+      <span>📝 <b>1500+</b> отзывов</span>
+    </div>
+    <a class="pb-btn" href="https://lex39039.github.io/rfrostov-portal/?clckid=36f7699f" target="_blank" rel="noopener">
+      Перейти на портал <span class="pb-arrow">→</span>
+    </a>
+  </div>
+  <!-- ▲ /БЛОК №1 ▲ -->
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 22-20" data-img="i (12).webp">
+      <span class="badge-hit">Утепление + Фасад</span>
+      <img src="i (12).webp" alt="Термопанель клинкер натуральный Арт. 22-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 22-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 23-20" data-img="i (13).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (13).webp" alt="Термопанель клинкер натуральный Арт. 23-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 23-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 24-20" data-img="i (14).webp">
+      <span class="badge-hit">Хит продаж</span>
+      <img src="i (14).webp" alt="Термопанель клинкер натуральный Арт. 24-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 24-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 25-20" data-img="i (15).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (15).webp" alt="Термопанель клинкер натуральный Арт. 25-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 25-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 26-20" data-img="i (16).webp">
+      <span class="badge-hit">Утепление + Фасад</span>
+      <img src="i (16).webp" alt="Термопанель клинкер натуральный Арт. 26-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 26-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <!-- ▼ CTA №2 ▼ -->
+  <div class="cta-row">
+    <div class="cta-text">
+      Не знаете, сколько нужно материала?
+      <small>Рассчитаем количество и стоимость по телефону</small>
+    </div>
+    <a class="cta-btn" href="tel:+79281647988">Получить консультацию</a>
+  </div>
+  <!-- ▲ CTA №2 ▲ -->
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 27-20" data-img="i (17).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i (17).webp" alt="Термопанель клинкер натуральный Арт. 27-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 27-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 28-20" data-img="i (18).webp">
+      <span class="badge-hit">Хит продаж</span>
+      <img src="i (18).webp" alt="Термопанель клинкер натуральный Арт. 28-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 28-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППУ</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-img-wrap" data-art="Арт. 29-20" data-img="i(19).webp">
+      <span class="badge-frost">F300</span>
+      <img src="i(19).webp" alt="Термопанель клинкер натуральный Арт. 29-20">
+    </div>
+    <div class="card-body">
+      <div class="card-title"><span class="art">Арт. 29-20</span>Термопанель клинкер натуральный</div>
+      <div class="price">2 100 ₽ <small>за м²</small></div>
+      <div class="mini-specs">
+        <span>Утеплитель: ППС</span>
+        <span>В наличии</span>
+        <span>Монтаж под ключ</span>
+      </div>
+      <a class="btn-order" href="tel:+79281647988">Заказать</a>
+    </div>
+  </div>
+
+  <!-- ▼ CTA №3 ▼ -->
+  <div class="cta-row">
+    <div class="cta-text">
+      Есть вопросы по монтажу?
+      <small>Проконсультируем бесплатно</small>
+    </div>
+    <a class="cta-btn" href="tel:+79281647988">Получить консультацию</a>
+  </div>
+  <!-- ▲ CTA №3 ▲ -->
+
+  <!-- ============ /КАРТОЧКИ ============ -->
+
+</div>
+
+<!-- ==== ПОДВАЛ ==== -->
+<footer>
+  <div>
+    СтройТех — фасадные термопанели из натурального клинкера ·
+    <a href="tel:+79281647988">+7 (928) 164-79-88</a>
+  </div>
+  <div class="portal-link">
+    Строительный портал Ростова-на-Дону —
+    <a href="https://lex39039.github.io/rfrostov-portal/?clckid=36f7699f" target="_blank" rel="noopener">
+      проверенные строительные компании →
+    </a>
+  </div>
+</footer>
+
+<!-- ==== ЛАЙТБОКС ==== -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <img id="lightboxImg" src="" alt="Термопанель клинкер натуральный">
+    <div class="lightbox-body">
+      <div class="lb-art" id="lightboxArt">Арт. 10-21</div>
+      <div class="lb-title">Термопанель клинкер натуральный</div>
+      <div class="lb-price">2 100 ₽ <small style="font-size:12px;font-weight:500;color:#777;">за м²</small></div>
+      <div class="lb-actions">
+        <a class="btn-order" href="tel:+79281647988">Позвонить и заказать</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var lightbox = document.getElementById('lightbox');
+    var lightboxImg = document.getElementById('lightboxImg');
+    var lightboxArt = document.getElementById('lightboxArt');
+    var closeBtn = document.getElementById('lightboxClose');
+
+    function openLightbox(wrap) {
+      var img = wrap.querySelector('img');
+      var art = wrap.getAttribute('data-art') || '';
+      lightboxImg.src = img ? img.src : '';
+      lightboxImg.alt = img ? img.alt : 'Термопанель клинкер натуральный';
+      lightboxArt.textContent = art;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.card-img-wrap').forEach(function(wrap) {
+      wrap.addEventListener('click', function() {
+        openLightbox(wrap);
+      });
+    });
+
+    closeBtn.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', function(e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+        closeLightbox();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
